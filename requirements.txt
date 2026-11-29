@@ -1,0 +1,9 @@
+﻿torch
+torchvision
+fastapi
+uvicorn
+python-multipart
+streamlit
+pillow
+scikit-learn
+requests

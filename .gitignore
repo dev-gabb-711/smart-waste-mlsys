@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/
+dataset/
+trashnet-data/
+artifacts/*.pt
+artifacts/*.pth
+feedback_data/*
+!feedback_data/.gitkeep
