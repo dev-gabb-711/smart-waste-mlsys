@@ -4137,1152 +4137,1404 @@
       "label": "plastic"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal156.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass87.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal1.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass70.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal33.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass342.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal76.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass486.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal51.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass105.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal35.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass54.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal10.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass72.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal152.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass223.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal392.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass174.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal237.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass276.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal145.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass479.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal40.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass109.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal375.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass21.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal276.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass489.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal41.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass407.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal179.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass213.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal150.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass461.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal312.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass196.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal359.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass127.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal52.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass1.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal342.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass194.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal30.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass259.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal287.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass218.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal329.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass85.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal305.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass417.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal135.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass432.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal286.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass268.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal161.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass137.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal105.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass158.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal293.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass257.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal280.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass362.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal95.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass100.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal263.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass106.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal390.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass470.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal339.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass254.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal301.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass209.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal330.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass163.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal167.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass278.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal211.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass145.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal120.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass2.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal223.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass412.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal407.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass172.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal172.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass264.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal321.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass192.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal226.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass304.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal206.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass305.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal325.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass46.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal60.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass58.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal178.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass10.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal222.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass119.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal324.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass40.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal31.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass368.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal364.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass459.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal396.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass123.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal32.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass55.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal75.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass211.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal210.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass239.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal267.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass395.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal118.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass287.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal318.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass265.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal264.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass338.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal160.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass32.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal257.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass300.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal327.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass327.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal100.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass490.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal21.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass313.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal354.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass98.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal148.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass104.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal109.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass388.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal61.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass359.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal72.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass460.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal68.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass253.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal219.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass478.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal217.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass80.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal304.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass31.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal186.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass454.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal113.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass191.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal381.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass152.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal319.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass410.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal26.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass484.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal49.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass501.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal3.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass318.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal24.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass153.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal183.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass380.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal99.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass181.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal259.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass160.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal175.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass125.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal128.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass92.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal194.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass7.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal337.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass88.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal19.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass187.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal163.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass494.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal11.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass333.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal185.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass346.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal106.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass34.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal137.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass336.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal344.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass103.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal244.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass414.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal104.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass220.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal168.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass481.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal278.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass198.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal209.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass49.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal189.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass476.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal146.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass99.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal398.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass413.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal131.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass212.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal94.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass279.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal373.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass168.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal34.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass319.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal63.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass285.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal54.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass206.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal16.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass423.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal239.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass402.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal277.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass451.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal43.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass16.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal127.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass309.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal393.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass61.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal8.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass195.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal218.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass161.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal157.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass314.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal279.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass349.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal181.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass11.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal92.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass251.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal196.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass409.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal213.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass132.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal77.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass42.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal389.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass293.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal282.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass439.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal91.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass150.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal300.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass50.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal402.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass354.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal208.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass498.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal266.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass469.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal7.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass64.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal345.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass280.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal311.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass222.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal303.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass102.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal188.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass443.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal233.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass39.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal372.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass437.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal368.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass477.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal379.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass339.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal184.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass128.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal236.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass246.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal107.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass186.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal394.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass228.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal252.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass9.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal28.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass468.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal315.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass129.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal215.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass19.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal316.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass77.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal97.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass383.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal235.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass68.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal334.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass233.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal169.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass117.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal200.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass28.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal207.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass325.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal114.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass277.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal340.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass157.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal133.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass348.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal306.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass288.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal254.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass84.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal173.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass120.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal406.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass175.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal370.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass113.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal247.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass176.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal251.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass267.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal82.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass430.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal44.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass455.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal229.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass237.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal205.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass345.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal212.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass393.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal67.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass95.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal14.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass438.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal274.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass185.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal88.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass183.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal134.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass350.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal336.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass24.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal326.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass219.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal85.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass22.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal158.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass66.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal265.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass321.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal361.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass377.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal153.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass156.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal132.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass306.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal248.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass139.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal268.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass483.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal18.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass488.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal56.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass424.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal273.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass263.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal220.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass441.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal57.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass448.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal245.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass352.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal333.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass436.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal96.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass312.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal399.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass214.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal176.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass208.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal346.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass392.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal177.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass316.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal55.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass63.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal395.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass425.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal314.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass230.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal117.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass315.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal22.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass361.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal191.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass428.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal9.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass35.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal288.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass226.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal47.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass324.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal123.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass3.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal310.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass188.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal119.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass472.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal388.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass236.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal348.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass8.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal352.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass399.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal309.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass248.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal383.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass116.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal377.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass5.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal362.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass418.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal174.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass184.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal103.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass303.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal80.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass440.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal125.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass463.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal166.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass385.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal195.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass421.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal246.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass115.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal45.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass215.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal192.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass411.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal230.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass466.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal198.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass235.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal410.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass390.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal87.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass457.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal313.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass169.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal116.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass244.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal204.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass347.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal102.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass337.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal2.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass114.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal108.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass398.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal366.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass330.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal347.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass420.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal190.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass493.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal115.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass500.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal180.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass173.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal285.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass94.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal253.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass245.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal291.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass247.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal228.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass329.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal214.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass301.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal349.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass311.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal48.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass43.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal98.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass471.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal187.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass96.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal129.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass381.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal139.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass229.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal350.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass273.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal64.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass205.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal328.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass326.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal338.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass180.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal154.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass133.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal25.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass71.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal232.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass179.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal65.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass190.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal162.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass217.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal404.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass166.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal238.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass146.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal193.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass207.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal380.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass167.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal124.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass485.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal281.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass26.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal20.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass189.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal12.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass434.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal240.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass367.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal341.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass334.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal323.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass370.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal23.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass177.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal15.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass252.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal78.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass200.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal258.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass446.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal397.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass447.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal335.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass397.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal371.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass135.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal357.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass340.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal71.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass75.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal39.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass456.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal322.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass210.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal295.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass148.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal302.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass373.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal384.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass14.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass266.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass371.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass178.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass426.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass108.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass366.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass406.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass389.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass291.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass286.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass464.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass462.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass364.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass60.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass134.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass310.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass107.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass30.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass118.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass282.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass131.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass487.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass357.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass33.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass204.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass344.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass274.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass496.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass18.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass404.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass328.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass394.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass154.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass25.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass232.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass59.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass162.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass475.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass238.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass193.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass444.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass124.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass375.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass281.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass20.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass12.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass240.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass341.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass323.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass372.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass23.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass15.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass73.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass258.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass467.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass335.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass433.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass416.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass65.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass56.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass379.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass322.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass295.jpg",
+      "label": "glass"
     }
   ],
   "val": [
@@ -6171,248 +6423,304 @@
       "label": "plastic"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal136.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass403.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal121.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass302.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal367.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass449.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal403.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass136.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal42.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass458.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal59.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass121.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal360.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass384.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal93.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass429.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal409.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass474.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal27.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass79.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal171.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass51.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal256.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass91.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal73.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass360.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal292.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass93.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal272.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass48.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal79.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass27.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal90.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass171.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal6.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass256.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal112.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass67.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal164.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass292.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal130.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass272.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal284.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass74.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal36.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass90.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal165.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass53.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal385.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass112.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal101.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass97.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal81.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass164.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal74.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass130.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal241.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass284.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal224.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass78.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal182.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass36.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal111.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass165.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal221.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass45.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal38.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass101.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal110.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass47.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal356.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass69.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal382.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass241.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal386.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass83.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal5.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass224.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal297.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass182.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal202.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass111.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal363.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass221.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal227.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass419.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal83.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass497.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal269.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass38.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal84.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass110.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal260.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass356.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal149.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass396.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal201.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass41.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal320.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass382.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal401.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass386.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal170.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass452.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal197.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass491.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal332.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass297.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal365.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass202.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal147.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass363.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal261.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass227.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal242.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass450.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal376.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass82.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal231.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass269.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal122.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass495.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass260.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass149.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass201.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass320.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass401.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass170.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass197.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass332.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass365.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass147.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass261.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass242.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass376.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass231.jpg",
+      "label": "glass"
     }
   ],
   "test": [
@@ -7313,252 +7621,308 @@
       "label": "plastic"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal294.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass122.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal70.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass76.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal262.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass294.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal289.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass445.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal155.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass6.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal408.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass262.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal250.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass289.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal50.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass155.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal358.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass408.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal37.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass250.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal126.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass81.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal355.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass358.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal159.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass37.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal270.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass126.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal143.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass355.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal299.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass159.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal141.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass473.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal138.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass270.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal140.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass44.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal13.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass442.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal317.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass143.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal46.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass299.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal17.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass141.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal271.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass138.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal216.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass482.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal405.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass140.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal69.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass13.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal296.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass317.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal243.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass415.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal142.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass17.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal66.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass271.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal290.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass216.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal283.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass405.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal89.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass62.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal255.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass296.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal29.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass243.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal203.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass142.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal307.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass435.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal86.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass290.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal199.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass283.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal62.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass89.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal353.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass480.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal4.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass255.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal400.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass29.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal151.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass203.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal53.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass57.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal144.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass307.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal298.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass86.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal378.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass199.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal331.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass499.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal308.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass431.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal234.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass353.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal343.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass453.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal374.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass52.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal275.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass4.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal249.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass400.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal58.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass492.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal351.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass151.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal369.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass422.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal391.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass465.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal387.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass144.jpg",
+      "label": "glass"
     },
     {
-      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\metal\\metal225.jpg",
-      "label": "metal"
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass298.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass378.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass331.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass308.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass234.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass343.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass374.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass275.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass249.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass427.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass351.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass369.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass391.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass387.jpg",
+      "label": "glass"
+    },
+    {
+      "path": "C:\\Users\\Gabriel\\Documents\\School\\Y3T1\\CEMCLRN\\MLSys Projects\\trashnet-raw\\dataset-resized\\glass\\glass225.jpg",
+      "label": "glass"
     }
   ]
 }

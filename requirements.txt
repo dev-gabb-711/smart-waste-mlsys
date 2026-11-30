@@ -7,3 +7,5 @@ streamlit
 pillow
 scikit-learn
 requests
+streamlit-webrtc
+av

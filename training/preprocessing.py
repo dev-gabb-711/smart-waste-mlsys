@@ -2,7 +2,7 @@ from PIL import Image
 from torch.utils.data import Dataset
 from torchvision import transforms
 
-CLASSES = ["cardboard", "paper", "plastic", "metal"]
+CLASSES = ["cardboard", "paper", "plastic", "glass"]
 CLASS_TO_IDX = {c: i for i, c in enumerate(CLASSES)}
 IDX_TO_CLASS = {i: c for i, c in enumerate(CLASSES)}
 
