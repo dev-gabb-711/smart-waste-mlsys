@@ -1,0 +1,17 @@
+{
+  "version": "v1.0.0",
+  "classes": [
+    "cardboard",
+    "paper",
+    "plastic",
+    "metal"
+  ],
+  "split_counts": {
+    "train": 1321,
+    "val": 282,
+    "test": 286
+  },
+  "test_accuracy": 0.9161,
+  "test_macro_f1": 0.9164,
+  "artifact_file": "model_v1.pt"
+}
