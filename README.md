@@ -53,6 +53,14 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
 
 Because raw datasets and binary `.pt` model files are excluded via `.gitignore`, follow these steps on your machine to reproduce the exact same environment and baseline model:
 
+### 0. How to Run the App
+
+Type into console
+```bash
+streamlit run edge_app/app.py
+```
+Then access the Localhost or Network Link, wait for it a bit too load and then feel free to test it
+
 ### 1. Clone the Repository & Create a Virtual Environment
 ```bash
 git clone https://github.com/dev-gabb-711/smart-waste-mlsys.git
