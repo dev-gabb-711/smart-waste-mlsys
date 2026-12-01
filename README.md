@@ -19,6 +19,15 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
    * **Baseline Test Macro-F1:** `0.9164`
 4. **Local Edge Inference Verification:** Implemented `edge_app/inference.py` and verified offline CPU inference on a held-out test image (`cardboard`, `0.9976` confidence, `241.55 ms` latency).
 
+### Day 2 — Edge Application UI (`[DATE]` — `[NAME]`)
+- **Completed:**
+  - Built the local Streamlit Edge application (`edge_app/app.py`) powered by offline CPU inference (`LocalWasteClassifier`, `v1.0.0`).
+  - Implemented **Live Webcam Stream** (`streamlit-webrtc`) with a real-time HUD overlay (predicted class, confidence score, and inference latency in ms) plus a frame-capture button for reviewing live detections.
+  - Added **Take Photo** (`st.camera_input`) and **Upload Image** (`st.file_uploader`) as instant fallback input modes.
+  - Built the user correction dropdown (`cardboard`, `paper`, `plastic`, `glass`) and local feedback submission stub (`feedback_data/pending_stub/`).
+  - Verified end-to-end input-to-prediction flow across all three input modes locally.
+- **Next Up:** Day 3 — Build the FastAPI Cloud service (`cloud_api/`) for feedback ingestion, metadata tracking, and model artifact distribution.
+
 ---
 
 ## System Architecture
