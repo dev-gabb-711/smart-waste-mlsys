@@ -1,4 +1,5 @@
-from fastapi import FastAPI, File, Form, UploadFile
+from typing import Optional
+from fastapi import FastAPI, File, Form, Query, UploadFile
 from fastapi.responses import FileResponse
 
 from cloud_api.model_registry import get_latest_model_meta, get_latest_model_path
@@ -36,12 +37,17 @@ async def submit_feedback(
 
 
 @app.get("/feedback")
-def get_feedback():
+def get_feedback(
+    limit: Optional[int] = Query(None, ge=1, le=1000, description="Return only the newest N records"),
+    unused_only: bool = Query(False, description="Only records not yet used in training"),
+):
     records = list_feedback_records()
-    return {
-        "total_count": len(records),
-        "records": records,
-    }
+    if unused_only:
+        records = [r for r in records if not r.get("used_in_training")]
+    total = len(records)
+    if limit is not None:
+        records = records[-limit:]
+    return {"total_count": total, "records": records}
 
 
 @app.get("/model/latest")
