@@ -9,3 +9,6 @@ scikit-learn
 requests
 streamlit-webrtc
 av
+matplotlib
+pytest
+httpx2

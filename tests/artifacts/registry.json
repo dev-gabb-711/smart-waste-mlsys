@@ -1,0 +1,10 @@
+{
+  "version": "v1.0.0",
+  "classes": [
+    "cardboard",
+    "paper",
+    "plastic",
+    "glass"
+  ],
+  "artifact_file": "model_v1.pt"
+}
