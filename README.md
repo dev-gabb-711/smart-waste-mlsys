@@ -28,6 +28,14 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
   - Verified end-to-end input-to-prediction flow across all three input modes locally.
 - **Next Up:** Day 3 — Build the FastAPI Cloud service (`cloud_api/`) for feedback ingestion, metadata tracking, and model artifact distribution.
 
+### Day 3 — Cloud API & Feedback Pipeline (`[DATE]` — `[NAME]`)
+- **Completed:**
+  - Implemented the FastAPI Cloud service (`cloud_api/main.py`) with interactive OpenAPI docs (`/docs`).
+  - Built persistent feedback ingestion and validation (`cloud_api/storage.py`) storing uploaded images in `feedback_data/images/` and structured metadata records in `feedback_data/records.jsonl`.
+  - Created the model artifact registry (`cloud_api/model_registry.py`, `artifacts/registry.json`) tracking the active `v1.0.0` model metadata.
+  - Verified all 5 Cloud API endpoints (`GET /health`, `POST /feedback`, `GET /feedback`, `GET /model/latest`, and `GET /model/download`) via Swagger UI.
+- **Next Up:** Day 4 — Wire the Edge app (`edge_app/api_client.py`) to the Cloud API and implement the replay-based fine-tuning update script (`training/train_update.py`).
+
 ---
 
 ## System Architecture
