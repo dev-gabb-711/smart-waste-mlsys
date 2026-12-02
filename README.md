@@ -34,6 +34,9 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
   - Built persistent feedback ingestion and validation (`cloud_api/storage.py`) storing uploaded images in `feedback_data/images/` and structured metadata records in `feedback_data/records.jsonl`.
   - Created the model artifact registry (`cloud_api/model_registry.py`, `artifacts/registry.json`) tracking the active `v1.0.0` model metadata.
   - Verified all 5 Cloud API endpoints (`GET /health`, `POST /feedback`, `GET /feedback`, `GET /model/latest`, and `GET /model/download`) via Swagger UI.
+  - Built persistent feedback ingestion and validation (`cloud_api/storage.py`): uploads must be real JPEG/PNG images (max 10 MB [NOTE: can be changed]), labels and confidence are checked, and records are written with file locking to `feedback_data/images/` and `feedback_data/records.jsonl`.
+  - Created the model artifact registry (`cloud_api/model_registry.py`, `artifacts/registry.json`) with version history and a `register_model()` helper so the training job can publish new model versions.
+  - Added optional `limit` and `unused_only` filters to `GET /feedback`.
 - **Next Up:** Day 4 — Wire the Edge app (`edge_app/api_client.py`) to the Cloud API and implement the replay-based fine-tuning update script (`training/train_update.py`).
 
 ---
