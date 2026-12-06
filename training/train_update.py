@@ -56,7 +56,7 @@ REGISTRY_PATH = ARTIFACT_DIR / "registry.json"
 
 VERSION = "v2.0.0"
 BATCH_SIZE = 32
-EPOCHS = 5
+EPOCHS = 10
 LEARNING_RATE = 1e-4
 REPLAY_PER_CLASS = 20          # train-split images replayed per class
 MAX_MACRO_F1_DROP = 0.01       # refuse to activate v2 if macro-F1 falls more than this

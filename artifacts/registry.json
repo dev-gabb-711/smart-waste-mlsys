@@ -11,8 +11,8 @@
     "val": 296,
     "test": 300
   },
-  "test_accuracy": 0.9067,
-  "test_macro_f1": 0.9055,
+  "test_accuracy": 0.9167,
+  "test_macro_f1": 0.9153,
   "artifact_file": "model_v2.pt",
   "versions": {
     "v1.0.0": {
@@ -40,8 +40,8 @@
         "plastic",
         "glass"
       ],
-      "test_accuracy": 0.9067,
-      "test_macro_f1": 0.9055,
+      "test_accuracy": 0.9167,
+      "test_macro_f1": 0.9153,
       "artifact_file": "model_v2.pt",
       "metadata_file": "model_v2.json"
     }
