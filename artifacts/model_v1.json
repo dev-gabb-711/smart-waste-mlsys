@@ -11,7 +11,7 @@
     "val": 296,
     "test": 300
   },
-  "test_accuracy": 0.8967,
-  "test_macro_f1": 0.8959,
+  "test_accuracy": 0.9033,
+  "test_macro_f1": 0.9025,
   "artifact_file": "model_v1.pt"
 }

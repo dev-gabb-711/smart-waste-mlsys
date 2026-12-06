@@ -1,0 +1,30 @@
+{
+  "version": "v2.0.0",
+  "classes": [
+    "cardboard",
+    "paper",
+    "plastic",
+    "glass"
+  ],
+  "split_counts": {
+    "feedback": 120,
+    "replay": 80,
+    "total_training": 200,
+    "test": 300
+  },
+  "test_accuracy": 0.9067,
+  "test_macro_f1": 0.9055,
+  "artifact_file": "model_v2.pt",
+  "base_version": "v1.0.0",
+  "baseline_test_accuracy": 0.9033,
+  "baseline_test_macro_f1": 0.9025,
+  "training": {
+    "epochs": 5,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "replay_per_class": 20,
+    "random_seed": 42,
+    "trainable": "classifier only (features frozen)"
+  },
+  "created_at": "2026-12-06T22:56:18"
+}

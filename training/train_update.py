@@ -1,70 +1,84 @@
+"""
+Incremental retraining (v1.0.0 -> v2.0.0).
 
-import sys
+Mixes new images from feedback_data/<class>/ with a fixed replay subset drawn
+ONLY from the train split (val and test are never used for training), fine-tunes
+the classifier of model_v1, then writes:
+
+    artifacts/model_v2.pt    same checkpoint keys as train_baseline.py
+    artifacts/model_v2.json  metadata (same fields as model_v1.json, plus extras)
+    artifacts/registry.json  "active_version" set to "v2.0.0" (v1 record kept)
+
+Run from anywhere:   python training/train_update.py
+Optional:            --force   activate v2 even if macro-F1 dropped vs v1
+
+The TrashNet folder is found by preprocessing.DATASET_ROOT (searches parent
+folders for trashnet-raw/dataset-resized; override with TRASHNET_DIR).
+"""
+
+import argparse
+import hashlib
 import json
+import os
 import random
-from pathlib import Path
+import sys
 from datetime import datetime
+from pathlib import Path, PureWindowsPath
 
 import torch
 import torch.nn as nn
-from torch.utils.data import Dataset, DataLoader
-from torchvision import models
+from sklearn.metrics import accuracy_score, classification_report, f1_score
 from PIL import Image
+from torch.utils.data import DataLoader, Dataset
+from torchvision.models import mobilenet_v2
 
 # ============================================================
-# PROJECT PATHS
+# PROJECT PATHS (all absolute, independent of the working dir)
 # ============================================================
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-
-# Make project-root modules importable.
 sys.path.insert(0, str(PROJECT_ROOT))
 
-from preprocessing import (
-    CLASS_TO_IDX,
-    IDX_TO_CLASS,
-    get_transforms
-)
+from preprocessing import CLASSES, CLASS_TO_IDX, DATASET_ROOT, get_transforms  # noqa: E402
 
-DATASET_ROOT = PROJECT_ROOT.parent / "trashnet-raw" / "dataset-resized"
-
-# Folder containing the six category folders.
 FEEDBACK_ROOT = PROJECT_ROOT / "feedback_data"
-
 MANIFEST_PATH = PROJECT_ROOT / "docs" / "split_manifest.json"
 
-MODEL_V1_PATH = PROJECT_ROOT / "artifacts" / "model_v1.pt"
-MODEL_V2_PATH = PROJECT_ROOT / "artifacts" / "model_v2.pt"
-METADATA_PATH = PROJECT_ROOT / "artifacts" / "model_v2_metadata.json"
-
+ARTIFACT_DIR = PROJECT_ROOT / "artifacts"
+MODEL_V1_PATH = ARTIFACT_DIR / "model_v1.pt"
+MODEL_V2_PATH = ARTIFACT_DIR / "model_v2.pt"
+METADATA_PATH = ARTIFACT_DIR / "model_v2.json"
+REGISTRY_PATH = ARTIFACT_DIR / "registry.json"
 
 # ============================================================
-# TRAINING CONFIGURATION
+# CONFIGURATION
 # ============================================================
 
+VERSION = "v2.0.0"
 BATCH_SIZE = 32
 EPOCHS = 5
-LEARNING_RATE = 0.0001
-
-# Number of original training images to replay per class.
-REPLAY_PER_CLASS = 20
-
+LEARNING_RATE = 1e-4
+REPLAY_PER_CLASS = 20          # train-split images replayed per class
+MAX_MACRO_F1_DROP = 0.01       # refuse to activate v2 if macro-F1 falls more than this
 RANDOM_SEED = 42
-NUM_WORKERS = 0
+IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 
-DEVICE = torch.device(
-    "cuda" if torch.cuda.is_available() else "cpu"
-)
+DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 random.seed(RANDOM_SEED)
 torch.manual_seed(RANDOM_SEED)
 
 
 # ============================================================
-# IMAGE DATASET
+# DATASET (opens the already-resolved path as is)
 # ============================================================
 
-class WasteDataset(Dataset):
+class ResolvedPathDataset(Dataset):
+    """
+    Unlike preprocessing.ManifestWasteDataset, this does not rebuild paths from
+    a hardcoded DATASET_ROOT, so it works for both TrashNet images and
+    feedback_data images on any laptop.
+    """
 
     def __init__(self, entries, transform=None):
         self.entries = entries
@@ -74,372 +88,261 @@ class WasteDataset(Dataset):
         return len(self.entries)
 
     def __getitem__(self, idx):
-
         item = self.entries[idx]
-
-        image = Image.open(item["path"]).convert("RGB")
-
+        img = Image.open(item["path"]).convert("RGB")
         if self.transform:
-            image = self.transform(image)
-
-        return image, item["label"]
+            img = self.transform(img)
+        return img, CLASS_TO_IDX[item["label"]]
 
 
 # ============================================================
-# IMAGE PATH RESOLUTION
+# MANIFEST LOADING (portable paths)
 # ============================================================
 
-def resolve_dataset_path(raw_path):
+def resolve_image_path(record):
+    """
+    split_manifest.json was written on another laptop, so its paths look like
+    C:\\Users\\Gabriel\\...\\dataset-resized\\glass\\glass12.jpg.
 
-    path = Path(raw_path)
+    Rebuild the path from the two parts that are machine independent, the
+    class label and the file name, under this machine's DATASET_ROOT.
+    PureWindowsPath understands both "\\" and "/" separators on any OS.
+    """
+    raw = record["path"]
+    label = record["label"]
+    filename = PureWindowsPath(raw).name
 
-    # Use the path directly if it already exists.
-    if path.is_absolute() and path.exists():
-        return path
+    local = DATASET_ROOT / label / filename
+    if local.exists():
+        return local
 
-    # Try relative to project root.
-    candidate = PROJECT_ROOT / path
-
-    if candidate.exists():
-        return candidate
-
-    # Reconstruct paths originating from another computer.
-    category = path.parent.name
-    filename = path.name
-
-    candidate = DATASET_ROOT / category / filename
-
-    if candidate.exists():
-        return candidate
+    # Fallback: the stored path happens to be valid on this machine.
+    direct = Path(raw)
+    if direct.exists():
+        return direct
 
     raise FileNotFoundError(
-        f"Dataset image not found: {raw_path}\n"
-        f"Attempted local path: {candidate}"
+        f"Image not found: {raw}\n"
+        f"Looked for: {local}\n"
+        f"Set the TRASHNET_DIR environment variable to your "
+        f"trashnet-raw/dataset-resized folder if it is somewhere else."
     )
 
 
-# ============================================================
-# LOAD ORIGINAL TRAIN / TEST MANIFEST
-# ============================================================
-
 def load_manifest():
-
     if not MANIFEST_PATH.exists():
         raise FileNotFoundError(MANIFEST_PATH)
 
-    with open(MANIFEST_PATH, "r") as f:
-        manifest = json.load(f)
+    manifest = json.loads(MANIFEST_PATH.read_text())
 
-    def process_entries(split_name):
-
+    def build(split_name):
         entries = []
-
         for record in manifest[split_name]:
-
-            raw_path = record["path"]
-            raw_label = record["label"]
-
-            if raw_label not in CLASS_TO_IDX:
+            if record["label"] not in CLASSES:
                 raise ValueError(
-                    f"Unknown class '{raw_label}' "
-                    f"in {split_name} split."
+                    f"Unknown class '{record['label']}' in {split_name} split."
                 )
-
             entries.append({
-                "path": resolve_dataset_path(raw_path),
-                "label": CLASS_TO_IDX[raw_label]
+                "path": str(resolve_image_path(record)),
+                "label": record["label"],
             })
-
         return entries
 
-    train_entries = process_entries("train")
-    test_entries = process_entries("test")
+    # The val split is deliberately never read.
+    train_entries = build("train")
+    test_entries = build("test")
 
     if not train_entries or not test_entries:
         raise ValueError("Train or test split is empty.")
 
-    print(f"Original training images: {len(train_entries)}")
-    print(f"Held-out test images: {len(test_entries)}")
-
+    print(f"Original train images: {len(train_entries)} | held-out test images: {len(test_entries)}")
     return train_entries, test_entries
 
 
 # ============================================================
-# LOAD NEW FEEDBACK IMAGES
+# FEEDBACK + REPLAY
 # ============================================================
 
 def load_feedback():
-
     if not FEEDBACK_ROOT.exists():
-        raise FileNotFoundError(
-            f"Feedback folder not found: {FEEDBACK_ROOT}"
-        )
+        raise FileNotFoundError(f"Feedback folder not found: {FEEDBACK_ROOT}")
 
     entries = []
-
-    supported_extensions = {
-        ".jpg", ".jpeg", ".png", ".webp"
-    }
-
     print("\nLoading feedback images...")
 
-    for class_name, class_idx in CLASS_TO_IDX.items():
-
-        class_folder = FEEDBACK_ROOT / class_name
-
-        if not class_folder.exists():
-            print(f"Skipping missing folder: {class_name}")
+    for cls in CLASSES:
+        folder = FEEDBACK_ROOT / cls
+        if not folder.exists():
+            print(f"  {cls}: no folder (skipped)")
             continue
-
         images = sorted(
-            path for path in class_folder.iterdir()
-            if path.is_file()
-            and path.suffix.lower() in supported_extensions
+            p for p in folder.iterdir()
+            if p.is_file()
+            and p.suffix.lower() in IMAGE_EXTENSIONS
+            and not p.name.startswith(".")
         )
-
-        for image_path in images:
-
-            entries.append({
-                "path": image_path,
-                "label": class_idx
-            })
-
-        print(f"{class_name}: {len(images)} images")
-
-    # Metal and trash are intentionally ignored because
-    # model_v1 only supports four classes.
+        entries.extend({"path": str(p), "label": cls} for p in images)
+        print(f"  {cls}: {len(images)} images")
 
     if not entries:
         raise ValueError(
-            "No supported feedback images were found. "
-            "Check your new_feedback folder."
+            f"No supported images found under {FEEDBACK_ROOT}. "
+            f"Expected feedback_data/<class>/<image>."
         )
-
     return entries
 
 
-# ============================================================
-# SELECT FIXED REPLAY SUBSET
-# ============================================================
+def file_hash(path):
+    return hashlib.md5(Path(path).read_bytes()).hexdigest()
+
+
+def check_no_test_leakage(test_entries, feedback_entries):
+    """Reject feedback that is a test image, by path or by identical content."""
+    test_paths = {str(Path(e["path"]).resolve()) for e in test_entries}
+    test_hashes = {file_hash(e["path"]) for e in test_entries}
+
+    bad = [
+        e["path"] for e in feedback_entries
+        if str(Path(e["path"]).resolve()) in test_paths
+        or file_hash(e["path"]) in test_hashes
+    ]
+    if bad:
+        raise ValueError(
+            f"{len(bad)} feedback image(s) are also in the test set "
+            f"(same file or identical content). Remove them, e.g.:\n  "
+            + "\n  ".join(bad[:5])
+        )
+
 
 def select_replay_subset(train_entries):
-
+    """Fixed, reproducible sample per class, from the train split only."""
     rng = random.Random(RANDOM_SEED)
+    replay = []
+    print("\nSelecting replay images (train split only)...")
 
-    replay_entries = []
-
-    print("\nSelecting replay images...")
-
-    for class_name, class_idx in CLASS_TO_IDX.items():
-
-        class_entries = [
-            entry for entry in train_entries
-            if entry["label"] == class_idx
-        ]
-
-        class_entries.sort(
-            key=lambda entry: str(entry["path"])
+    for cls in CLASSES:
+        pool = sorted(
+            (e for e in train_entries if e["label"] == cls),
+            key=lambda e: e["path"],
         )
-
-        count = min(
-            REPLAY_PER_CLASS,
-            len(class_entries)
-        )
-
-        selected = rng.sample(class_entries, count)
-
-        replay_entries.extend(selected)
-
-        print(f"{class_name}: {count} replay images")
-
-    return replay_entries
+        count = min(REPLAY_PER_CLASS, len(pool))
+        replay.extend(rng.sample(pool, count))
+        print(f"  {cls}: {count}")
+    return replay
 
 
 # ============================================================
-# LOAD BASELINE MODEL
+# MODEL
 # ============================================================
 
 def load_baseline_model():
-
     if not MODEL_V1_PATH.exists():
         raise FileNotFoundError(MODEL_V1_PATH)
 
-    model = models.mobilenet_v2(weights=None)
+    checkpoint = torch.load(MODEL_V1_PATH, map_location=DEVICE)
 
-    model.classifier[1] = nn.Linear(
-        model.last_channel,
-        len(CLASS_TO_IDX)
-    )
+    if list(checkpoint["classes"]) != list(CLASSES):
+        raise ValueError(
+            f"Class mismatch: model_v1 has {checkpoint['classes']}, "
+            f"preprocessing.CLASSES is {CLASSES}."
+        )
 
-    checkpoint = torch.load(
-        MODEL_V1_PATH,
-        map_location=DEVICE,
-        weights_only=False
-    )
-
-    # Support common checkpoint formats.
-    if isinstance(checkpoint, nn.Module):
-        state_dict = checkpoint.state_dict()
-
-    elif isinstance(checkpoint, dict):
-
-        if "model_state_dict" in checkpoint:
-            state_dict = checkpoint["model_state_dict"]
-
-        elif "state_dict" in checkpoint:
-            state_dict = checkpoint["state_dict"]
-
-        else:
-            state_dict = checkpoint
-
-    else:
-        raise ValueError("Unsupported model checkpoint format.")
-
-    # Handle checkpoints saved using DataParallel.
-    if any(key.startswith("module.") for key in state_dict):
-        state_dict = {
-            key.removeprefix("module."): value
-            for key, value in state_dict.items()
-        }
-
-    # Strict loading ensures the original four-class
-    # architecture and weights are compatible.
-    model.load_state_dict(state_dict, strict=True)
-
+    model = mobilenet_v2(weights=None)
+    model.classifier[1] = nn.Linear(model.last_channel, len(CLASSES))
+    model.load_state_dict(checkpoint["state_dict"], strict=True)
     return model.to(DEVICE)
 
 
-# ============================================================
-# TRAIN MODEL
-# ============================================================
+def train(model, loader):
+    # Same recipe as the baseline: backbone frozen, classifier trained.
+    for p in model.features.parameters():
+        p.requires_grad = False
 
-def train_model(model, train_loader):
-
+    optimizer = torch.optim.Adam(model.classifier.parameters(), lr=LEARNING_RATE)
     criterion = nn.CrossEntropyLoss()
 
-    optimizer = torch.optim.Adam(
-        model.parameters(),
-        lr=LEARNING_RATE
-    )
-
-    print("\nStarting fine-tuning...\n")
-
+    print("\nFine-tuning classifier...")
     for epoch in range(EPOCHS):
-
         model.train()
+        model.features.eval()  # keep BatchNorm statistics fixed on the small set
 
-        running_loss = 0.0
-        correct = 0
-        total = 0
-
-        for images, labels in train_loader:
-
-            images = images.to(DEVICE)
-            labels = labels.to(DEVICE)
-
+        loss_sum, correct, total = 0.0, 0, 0
+        for x, y in loader:
+            x, y = x.to(DEVICE), y.to(DEVICE)
             optimizer.zero_grad()
-
-            outputs = model(images)
-
-            loss = criterion(outputs, labels)
-
+            out = model(x)
+            loss = criterion(out, y)
             loss.backward()
             optimizer.step()
 
-            running_loss += loss.item()
-
-            predictions = outputs.argmax(dim=1)
-
-            total += labels.size(0)
-            correct += (predictions == labels).sum().item()
-
-        epoch_loss = running_loss / len(train_loader)
-        accuracy = 100 * correct / total
+            loss_sum += loss.item()
+            total += y.size(0)
+            correct += (out.argmax(dim=1) == y).sum().item()
 
         print(
-            f"Epoch [{epoch + 1}/{EPOCHS}] "
-            f"Loss: {epoch_loss:.4f} "
-            f"Accuracy: {accuracy:.2f}%"
+            f"  Epoch {epoch + 1}/{EPOCHS} | "
+            f"Loss: {loss_sum / len(loader):.4f} | Acc: {100 * correct / total:.2f}%"
         )
 
 
-# ============================================================
-# EVALUATE MODEL
-# ============================================================
-
-def evaluate_model(model, test_loader):
-
+def evaluate(model, loader, detailed=False):
     model.eval()
-
-    correct = 0
-    total = 0
-
-    num_classes = len(CLASS_TO_IDX)
-
-    confusion_matrix = torch.zeros(
-        num_classes,
-        num_classes,
-        dtype=torch.int64
-    )
-
+    preds, targets = [], []
     with torch.no_grad():
+        for x, y in loader:
+            out = model(x.to(DEVICE))
+            preds.extend(out.argmax(dim=1).cpu().tolist())
+            targets.extend(y.tolist())
 
-        for images, labels in test_loader:
+    acc = accuracy_score(targets, preds)
+    macro_f1 = f1_score(targets, preds, average="macro")
+    if detailed:
+        print(classification_report(targets, preds, target_names=CLASSES, digits=4))
+    return round(acc, 4), round(macro_f1, 4)
 
-            images = images.to(DEVICE)
-            labels = labels.to(DEVICE)
 
-            outputs = model(images)
+# ============================================================
+# SAVING
+# ============================================================
 
-            predictions = outputs.argmax(dim=1)
+def write_json_atomic(path, data):
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(data, indent=2))
+    tmp.replace(path)
 
-            correct += (predictions == labels).sum().item()
-            total += labels.size(0)
 
-            for actual, predicted in zip(labels, predictions):
+REGISTRY_FIELDS = ("version", "classes", "test_accuracy", "test_macro_f1", "artifact_file")
 
-                confusion_matrix[
-                    actual.item(),
-                    predicted.item()
-                ] += 1
 
-    accuracy = correct / total if total else 0
+def update_registry(meta):
+    """
+    registry.json used to hold only the v1 metadata at the top level. Keep that
+    record under "versions", add v2, set "active_version", and mirror the v2
+    values into the old top-level fields so a reader that still looks at
+    "artifact_file" also ends up on model_v2.pt.
+    """
+    registry = {}
+    if REGISTRY_PATH.exists():
+        registry = json.loads(REGISTRY_PATH.read_text())
 
-    class_metrics = {}
+    versions = registry.setdefault("versions", {})
 
-    for class_name, class_idx in CLASS_TO_IDX.items():
-
-        tp = confusion_matrix[class_idx, class_idx].item()
-
-        fp = (
-            confusion_matrix[:, class_idx].sum().item() - tp
-        )
-
-        fn = (
-            confusion_matrix[class_idx, :].sum().item() - tp
-        )
-
-        precision = tp / (tp + fp) if tp + fp else 0
-        recall = tp / (tp + fn) if tp + fn else 0
-
-        f1 = (
-            2 * precision * recall / (precision + recall)
-            if precision + recall else 0
-        )
-
-        class_metrics[class_name] = {
-            "precision": precision,
-            "recall": recall,
-            "f1_score": f1
+    old_version = registry.get("version")
+    if old_version and old_version not in versions:
+        versions[old_version] = {
+            k: registry[k]
+            for k in REGISTRY_FIELDS + ("split_counts",)
+            if k in registry
         }
 
-    return {
-        "accuracy": accuracy,
-        "correct": correct,
-        "total": total,
-        "confusion_matrix": confusion_matrix.tolist(),
-        "class_metrics": class_metrics
-    }
+    versions[VERSION] = {k: meta[k] for k in REGISTRY_FIELDS}
+    versions[VERSION]["metadata_file"] = METADATA_PATH.name
+
+    for k in REGISTRY_FIELDS:
+        registry[k] = meta[k]
+    registry["active_version"] = VERSION
+
+    write_json_atomic(REGISTRY_PATH, registry)
 
 
 # ============================================================
@@ -447,146 +350,95 @@ def evaluate_model(model, test_loader):
 # ============================================================
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--force", action="store_true",
+                        help="activate v2 even if macro-F1 dropped vs v1")
+    args = parser.parse_args()
 
-    print("===================================")
-    print("       MODEL UPDATE PROCESS")
-    print("===================================")
+    print(f"Incremental update -> {VERSION} | device: {DEVICE}")
 
-    print(f"Device: {DEVICE}")
-    print(f"Supported classes: {list(CLASS_TO_IDX.keys())}")
-
-    # 1. Load original train and test splits.
     train_entries, test_entries = load_manifest()
-
-    # 2. Load new feedback images.
     feedback_entries = load_feedback()
+    check_no_test_leakage(test_entries, feedback_entries)
 
-    print(f"\nTotal feedback images: {len(feedback_entries)}")
-
-    # 3. Ensure feedback images do not overlap with test data.
-    test_paths = {
-        str(entry["path"].resolve())
-        for entry in test_entries
-    }
-
-    feedback_paths = {
-        str(entry["path"].resolve())
-        for entry in feedback_entries
-    }
-
-    overlap = test_paths.intersection(feedback_paths)
-
-    if overlap:
-        raise ValueError(
-            f"Feedback contains {len(overlap)} test images. "
-            "Remove these before fine-tuning."
-        )
-
-    # 4. Select replay images exclusively from train split.
     replay_entries = select_replay_subset(train_entries)
-
-    print(f"\nReplay images: {len(replay_entries)}")
-
-    # 5. Combine feedback and replay.
     update_entries = feedback_entries + replay_entries
-
     random.Random(RANDOM_SEED).shuffle(update_entries)
-
-    print(f"Total fine-tuning images: {len(update_entries)}")
-
-    # 6. Create datasets using existing preprocessing.
-    update_dataset = WasteDataset(
-        update_entries,
-        transform=get_transforms(train=True)
-    )
-
-    test_dataset = WasteDataset(
-        test_entries,
-        transform=get_transforms(train=False)
+    print(
+        f"\nFeedback: {len(feedback_entries)} | Replay: {len(replay_entries)} "
+        f"| Total: {len(update_entries)}"
     )
 
     train_loader = DataLoader(
-        update_dataset,
-        batch_size=BATCH_SIZE,
-        shuffle=True,
-        num_workers=NUM_WORKERS
+        ResolvedPathDataset(update_entries, get_transforms(True)),
+        batch_size=BATCH_SIZE, shuffle=True,
     )
-
     test_loader = DataLoader(
-        test_dataset,
+        ResolvedPathDataset(test_entries, get_transforms(False)),
         batch_size=BATCH_SIZE,
-        shuffle=False,
-        num_workers=NUM_WORKERS
     )
 
-    # 7. Load a separate copy of model_v1.
     model = load_baseline_model()
 
-    # 8. Fine-tune the model.
-    train_model(model, train_loader)
+    v1_acc, v1_f1 = evaluate(model, test_loader)
+    print(f"\nv1 on test set | Acc: {v1_acc} | Macro-F1: {v1_f1}")
 
-    # 9. Evaluate using the held-out test split.
-    print("\n===================================")
-    print("       MODEL EVALUATION")
-    print("===================================")
+    train(model, train_loader)
 
-    metrics = evaluate_model(model, test_loader)
+    print("\nPer-class test report (v2):")
+    v2_acc, v2_f1 = evaluate(model, test_loader, detailed=True)
+    print(f"v2 on test set | Acc: {v2_acc} | Macro-F1: {v2_f1}")
+    print(f"Change vs v1   | Acc: {v2_acc - v1_acc:+.4f} | Macro-F1: {v2_f1 - v1_f1:+.4f}")
 
-    print(
-        f"\nTest accuracy: {metrics['accuracy'] * 100:.2f}%"
-    )
-
-    for class_name, values in metrics["class_metrics"].items():
-
+    if (v1_f1 - v2_f1) > MAX_MACRO_F1_DROP and not args.force:
         print(
-            f"{class_name}: "
-            f"Precision={values['precision']:.4f}, "
-            f"Recall={values['recall']:.4f}, "
-            f"F1={values['f1_score']:.4f}"
+            f"\nv2 NOT saved or activated: macro-F1 dropped by {v1_f1 - v2_f1:.4f} "
+            f"(limit {MAX_MACRO_F1_DROP}). Use --force to override. "
+            f"registry.json is unchanged, so v1 stays active."
         )
+        sys.exit(1)
 
-    # 10. Save updated model.
-    torch.save(
-        model.state_dict(),
-        MODEL_V2_PATH
-    )
+    ARTIFACT_DIR.mkdir(parents=True, exist_ok=True)
 
-    # 11. Save metadata.
-    metadata = {
+    # Exactly the same keys as train_baseline.py.
+    torch.save({
+        "version": VERSION,
+        "classes": CLASSES,
+        "state_dict": model.state_dict(),
+    }, MODEL_V2_PATH)
 
-        "model_version": "v2",
-        "base_model": "model_v1.pt",
-
-        "created_at": datetime.now().isoformat(),
-
-        "device": str(DEVICE),
-
-        "classes": list(CLASS_TO_IDX.keys()),
-        "class_to_idx": CLASS_TO_IDX,
-
+    meta = {
+        "version": VERSION,
+        "classes": CLASSES,
+        "split_counts": {
+            "feedback": len(feedback_entries),
+            "replay": len(replay_entries),
+            "total_training": len(update_entries),
+            "test": len(test_entries),
+        },
+        "test_accuracy": v2_acc,
+        "test_macro_f1": v2_f1,
+        "artifact_file": "model_v2.pt",
+        "base_version": "v1.0.0",
+        "baseline_test_accuracy": v1_acc,
+        "baseline_test_macro_f1": v1_f1,
         "training": {
-            "feedback_samples": len(feedback_entries),
-            "replay_samples": len(replay_entries),
-            "total_samples": len(update_entries),
             "epochs": EPOCHS,
             "batch_size": BATCH_SIZE,
             "learning_rate": LEARNING_RATE,
             "replay_per_class": REPLAY_PER_CLASS,
-            "random_seed": RANDOM_SEED
+            "random_seed": RANDOM_SEED,
+            "trainable": "classifier only (features frozen)",
         },
-
-        "evaluation": metrics
+        "created_at": datetime.now().isoformat(timespec="seconds"),
     }
+    write_json_atomic(METADATA_PATH, meta)
 
-    with open(METADATA_PATH, "w") as f:
-        json.dump(metadata, f, indent=4)
+    # Last step: only flip the active version once the model and metadata exist.
+    update_registry(meta)
 
-    print("\n===================================")
-    print("       UPDATE COMPLETED")
-    print("===================================")
-
-    print(f"Updated model: {MODEL_V2_PATH}")
-    print(f"Metadata: {METADATA_PATH}")
+    print(f"\nSaved {MODEL_V2_PATH.name} and {METADATA_PATH.name}")
+    print(f'registry.json: "active_version" = "{VERSION}"')
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 {
-  "version": "v1.0.0",
+  "version": "v2.0.0",
   "classes": [
     "cardboard",
     "paper",
@@ -11,7 +11,40 @@
     "val": 296,
     "test": 300
   },
-  "test_accuracy": 0.8967,
-  "test_macro_f1": 0.8959,
-  "artifact_file": "model_v1.pt"
+  "test_accuracy": 0.9067,
+  "test_macro_f1": 0.9055,
+  "artifact_file": "model_v2.pt",
+  "versions": {
+    "v1.0.0": {
+      "version": "v1.0.0",
+      "classes": [
+        "cardboard",
+        "paper",
+        "plastic",
+        "glass"
+      ],
+      "test_accuracy": 0.8967,
+      "test_macro_f1": 0.8959,
+      "artifact_file": "model_v1.pt",
+      "split_counts": {
+        "train": 1384,
+        "val": 296,
+        "test": 300
+      }
+    },
+    "v2.0.0": {
+      "version": "v2.0.0",
+      "classes": [
+        "cardboard",
+        "paper",
+        "plastic",
+        "glass"
+      ],
+      "test_accuracy": 0.9067,
+      "test_macro_f1": 0.9055,
+      "artifact_file": "model_v2.pt",
+      "metadata_file": "model_v2.json"
+    }
+  },
+  "active_version": "v2.0.0"
 }

@@ -1,0 +1,81 @@
+{
+    "model_version": "v2",
+    "base_model": "model_v1.pt",
+    "created_at": "2026-12-04T06:18:01.610694",
+    "device": "cpu",
+    "classes": [
+        "cardboard",
+        "paper",
+        "plastic",
+        "glass"
+    ],
+    "class_to_idx": {
+        "cardboard": 0,
+        "paper": 1,
+        "plastic": 2,
+        "glass": 3
+    },
+    "training": {
+        "feedback_samples": 120,
+        "replay_samples": 80,
+        "total_samples": 200,
+        "epochs": 5,
+        "batch_size": 32,
+        "learning_rate": 0.0001,
+        "replay_per_class": 20,
+        "random_seed": 42
+    },
+    "evaluation": {
+        "accuracy": 0.88,
+        "correct": 264,
+        "total": 300,
+        "confusion_matrix": [
+            [
+                55,
+                5,
+                0,
+                1
+            ],
+            [
+                4,
+                84,
+                0,
+                2
+            ],
+            [
+                1,
+                6,
+                56,
+                10
+            ],
+            [
+                1,
+                2,
+                4,
+                69
+            ]
+        ],
+        "class_metrics": {
+            "cardboard": {
+                "precision": 0.9016393442622951,
+                "recall": 0.9016393442622951,
+                "f1_score": 0.9016393442622952
+            },
+            "paper": {
+                "precision": 0.865979381443299,
+                "recall": 0.9333333333333333,
+                "f1_score": 0.8983957219251337
+            },
+            "plastic": {
+                "precision": 0.9333333333333333,
+                "recall": 0.7671232876712328,
+                "f1_score": 0.8421052631578947
+            },
+            "glass": {
+                "precision": 0.8414634146341463,
+                "recall": 0.9078947368421053,
+                "f1_score": 0.8734177215189874
+            }
+        }
+    }
+}
