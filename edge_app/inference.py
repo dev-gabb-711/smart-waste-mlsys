@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 import json
 import sys
 import time
@@ -64,31 +66,41 @@ def load_model(weights_path: Path | str | None = None) -> nn.Module:
     """Loads (or reloads) checkpoint weights onto CPU and sets eval mode."""
     global _MODEL, MODEL_VERSION, CLASS_NAMES
 
+    resolved_version = MODEL_VERSION
     if weights_path is not None:
         target_path = Path(weights_path)
     else:
-        target_path, MODEL_VERSION = _resolve_active_model_path()
+        target_path, resolved_version = _resolve_active_model_path()
 
+    if not target_path.exists():
+        # Never fall back to random weights: predictions would be meaningless.
+        raise FileNotFoundError(
+            f"Model file not found: {target_path}. "
+            f"Run `python training/train_baseline.py` to create artifacts/model_v1.pt."
+        )
+
+    checkpoint = torch.load(target_path, map_location=DEVICE, weights_only=True)
     ckpt_classes = list(CLASSES)
-    state_dict = None
+    ckpt_version = None
+    if isinstance(checkpoint, dict) and "state_dict" in checkpoint:
+        state_dict = checkpoint["state_dict"]
+        ckpt_classes = list(checkpoint.get("classes", CLASSES))
+        ckpt_version = checkpoint.get("version")
+    else:
+        state_dict = checkpoint
 
-    if target_path.exists():
-        checkpoint = torch.load(target_path, map_location=DEVICE, weights_only=True)
-        if isinstance(checkpoint, dict) and "state_dict" in checkpoint:
-            state_dict = checkpoint["state_dict"]
-            ckpt_classes = list(checkpoint.get("classes", CLASSES))
-            if weights_path is None and "version" in checkpoint:
-                MODEL_VERSION = checkpoint["version"]
-        else:
-            state_dict = checkpoint
-
-    CLASS_NAMES = ckpt_classes
-    model = _build_mobilenet_v2(num_classes=len(CLASS_NAMES))
-    if state_dict is not None:
-        model.load_state_dict(state_dict)
-
+    # Build and load fully before swapping globals, so a bad file leaves the
+    # current model untouched and a live webcam thread never sees a half-loaded model.
+    model = _build_mobilenet_v2(num_classes=len(ckpt_classes))
+    model.load_state_dict(state_dict)
     model.to(DEVICE)
     model.eval()
+
+    CLASS_NAMES = ckpt_classes
+    if ckpt_version:
+        MODEL_VERSION = ckpt_version
+    elif weights_path is None:
+        MODEL_VERSION = resolved_version
     _MODEL = model
     return _MODEL
 
