@@ -39,6 +39,20 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
   - Added optional `limit` and `unused_only` filters to `GET /feedback`.
 - **Next Up:** Day 4 — Wire the Edge app (`edge_app/api_client.py`) to the Cloud API and implement the replay-based fine-tuning update script (`training/train_update.py`).
 
+### Day 4 — Edge UI Integration, Model Hot-Reload & Bug Fixes (`12/07/2026` — `Kent Lopez`)
+- **Completed:**
+  - Rebuilt the Streamlit Edge app (`edge_app/app.py`) on the new inference API (`predict`, `reload_model`) — the old `LocalWasteClassifier` import and hardcoded `model_v1.pt` path were removed.
+  - Prediction panel now shows **Predicted class, Confidence, Latency (ms), and Model version**, plus a per-class probability breakdown. The live webcam HUD also shows the model version.
+  - Wired **Submit Feedback** to `edge_app/api_client.submit_feedback()`. If the Cloud is unreachable (or the client isn't ready), feedback is queued locally in `feedback_data/pending_stub/` with a warning — the app never crashes offline.
+  - Added a **sidebar model panel**: active version, **Check for model update** (queries `/model/latest`, downloads the new artifact to `artifacts/downloads/`, hot-swaps it), and **Reload local model** (re-reads `artifacts/registry.json`).
+  - Verified **v1.0.0 → v2.0.0 hot-reload without restarting the app** (and back to v1.0.0) on the same test image.
+  - **Fixes:** Python 3.9 compatibility in `edge_app/inference.py` and `edge_app/app.py` (`X | None` type hints); `inference.py` now raises a clear error when the model file is missing instead of silently using random weights; `requirements.txt` typo `httpx2` → `httpx`; `.gitignore` now excludes `artifacts/downloads/`.
+  - `pytest -v`: **12 passed, 2 skipped** (skips waiting on `api_client.submit_feedback` and the Cloud model-download test).
+- **Next Up:**
+  - Implement `edge_app/api_client.py` (`submit_feedback`, `get_latest_model_info`, `download_latest_model`) with timeouts and graceful offline failure.
+  - Full end-to-end demo run: predict → submit feedback → retrain `v2.0.0` → pull update from the sidebar.
+  - Fill in final v2.0.0 accuracy, macro-F1, and Edge CPU latency in `docs/results.md`.
+
 ---
 
 ## System Architecture
