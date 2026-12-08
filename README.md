@@ -8,50 +8,138 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
 
 ### Day 1 — Repository Skeleton, Dataset Lock & Baseline Model (`v1.0.0`)
 * **Completed by:** Gabriel Infante
-* **Date:** 11/30/2026
-* **Status:** Completed and verified
 
-**What was completed:**
 1. **Repository & Environment Setup:** Initialized the `smart-waste-mlsys` directory structure (`edge_app/`, `cloud_api/`, `training/`, `artifacts/`, `feedback_data/`, `tests/`, `docs/`), configured `.gitignore` to exclude raw datasets and binary `.pt` checkpoints, and locked dependencies in `requirements.txt`.
-2. **Dataset & Split Lock:** Downloaded the **TrashNet** dataset outside the repository (`../trashnet-raw/dataset-resized`) and locked the four target classes (`cardboard`, `paper`, `plastic`, `metal`). Generated a deterministic 70% / 15% / 15% train/validation/test split saved in `docs/split_manifest.json` so all team members use the exact same data partitions and the held-out test set (`286` images) is never leaked into training or replay.
+2. **Dataset & Split Lock:** Downloaded the **TrashNet** dataset outside the repository (`../trashnet-raw/dataset-resized`) and locked the four target classes (`cardboard`, `paper`, `plastic`, `glass`). Generated a deterministic 70% / 15% / 15% train/validation/test split saved in `docs/split_manifest.json` (`1,980` total images: `1,384` train, `296` val, `300` test) so all team members use the exact same data partitions and the held-out test set is never leaked into training or replay.
 3. **Baseline Transfer Learning (`v1.0.0`):** Fine-tuned a pretrained `MobileNetV2` classifier (`training/train_baseline.py`) and saved the baseline artifact (`artifacts/model_v1.pt`) and metadata (`artifacts/model_v1.json`).
-   * **Baseline Test Accuracy:** `91.61%`
-   * **Baseline Test Macro-F1:** `0.9164`
-4. **Local Edge Inference Verification:** Implemented `edge_app/inference.py` and verified offline CPU inference on a held-out test image (`cardboard`, `0.9976` confidence, `241.55 ms` latency).
+   * **Published Baseline Test Accuracy:** `89.67%` (`0.8967`)
+   * **Published Baseline Test Macro-F1:** `0.8959`
+4. **Local Edge Inference Verification:** Implemented `edge_app/inference.py` and verified offline CPU inference.
 
-### Day 2 — Edge Application UI (`[DATE]` — `[NAME]`)
-- **Completed:**
-  - Built the local Streamlit Edge application (`edge_app/app.py`) powered by offline CPU inference (`LocalWasteClassifier`, `v1.0.0`).
-  - Implemented **Live Webcam Stream** (`streamlit-webrtc`) with a real-time HUD overlay (predicted class, confidence score, and inference latency in ms) plus a frame-capture button for reviewing live detections.
+### Day 2 — Edge Application UI (`edge_app/app.py`)
+- **Completed by:** Marion Melanio
+
+  - Built the local Streamlit Edge application (`edge_app/app.py`) powered by offline CPU inference.
+  - Implemented **Live Webcam Stream** (`streamlit-webrtc`) with a real-time HUD overlay (predicted class, confidence score, model version, and inference latency in ms) plus a frame-capture button for reviewing live detections.
   - Added **Take Photo** (`st.camera_input`) and **Upload Image** (`st.file_uploader`) as instant fallback input modes.
-  - Built the user correction dropdown (`cardboard`, `paper`, `plastic`, `glass`) and local feedback submission stub (`feedback_data/pending_stub/`).
+  - Built the user correction dropdown (`cardboard`, `paper`, `plastic`, `glass`) and local offline feedback queue (`feedback_data/pending_stub/`).
   - Verified end-to-end input-to-prediction flow across all three input modes locally.
-- **Next Up:** Day 3 — Build the FastAPI Cloud service (`cloud_api/`) for feedback ingestion, metadata tracking, and model artifact distribution.
 
-### Day 3 — Cloud API & Feedback Pipeline (`[DATE]` — `[NAME]`)
-- **Completed:**
+### Day 3 — Cloud API & Feedback Pipeline (`cloud_api/`)
+- **Completed by:** Sofia Maravilla
+
   - Implemented the FastAPI Cloud service (`cloud_api/main.py`) with interactive OpenAPI docs (`/docs`).
-  - Built persistent feedback ingestion and validation (`cloud_api/storage.py`) storing uploaded images in `feedback_data/images/` and structured metadata records in `feedback_data/records.jsonl`.
-  - Created the model artifact registry (`cloud_api/model_registry.py`, `artifacts/registry.json`) tracking the active `v1.0.0` model metadata.
-  - Verified all 5 Cloud API endpoints (`GET /health`, `POST /feedback`, `GET /feedback`, `GET /model/latest`, and `GET /model/download`) via Swagger UI.
-  - Built persistent feedback ingestion and validation (`cloud_api/storage.py`): uploads must be real JPEG/PNG images (max 10 MB [NOTE: can be changed]), labels and confidence are checked, and records are written with file locking to `feedback_data/images/` and `feedback_data/records.jsonl`.
-  - Created the model artifact registry (`cloud_api/model_registry.py`, `artifacts/registry.json`) with version history and a `register_model()` helper so the training job can publish new model versions.
-  - Added optional `limit` and `unused_only` filters to `GET /feedback`.
-- **Next Up:** Day 4 — Wire the Edge app (`edge_app/api_client.py`) to the Cloud API and implement the replay-based fine-tuning update script (`training/train_update.py`).
+  - Built persistent feedback ingestion and validation (`cloud_api/storage.py`): uploads are validated as real JPEG/PNG images (max 10 MB), labels and confidence are checked, and records are written atomically with file locking to `feedback_data/images/` and `feedback_data/records.jsonl`.
+  - Created the model artifact registry (`cloud_api/model_registry.py`, `artifacts/registry.json`) with version history and `register_model()` support.
+  - Verified all 5 Cloud API endpoints (`GET /health`, `POST /feedback`, `GET /feedback`, `GET /model/latest`, and `GET /model/download`).
 
-### Day 4 — Edge UI Integration, Model Hot-Reload & Bug Fixes (`12/07/2026` — `Kent Lopez`)
-- **Completed:**
-  - Rebuilt the Streamlit Edge app (`edge_app/app.py`) on the new inference API (`predict`, `reload_model`) — the old `LocalWasteClassifier` import and hardcoded `model_v1.pt` path were removed.
-  - Prediction panel now shows **Predicted class, Confidence, Latency (ms), and Model version**, plus a per-class probability breakdown. The live webcam HUD also shows the model version.
-  - Wired **Submit Feedback** to `edge_app/api_client.submit_feedback()`. If the Cloud is unreachable (or the client isn't ready), feedback is queued locally in `feedback_data/pending_stub/` with a warning — the app never crashes offline.
-  - Added a **sidebar model panel**: active version, **Check for model update** (queries `/model/latest`, downloads the new artifact to `artifacts/downloads/`, hot-swaps it), and **Reload local model** (re-reads `artifacts/registry.json`).
-  - Verified **v1.0.0 → v2.0.0 hot-reload without restarting the app** (and back to v1.0.0) on the same test image.
-  - **Fixes:** Python 3.9 compatibility in `edge_app/inference.py` and `edge_app/app.py` (`X | None` type hints); `inference.py` now raises a clear error when the model file is missing instead of silently using random weights; `requirements.txt` typo `httpx2` → `httpx`; `.gitignore` now excludes `artifacts/downloads/`.
-  - `pytest -v`: **12 passed, 2 skipped** (skips waiting on `api_client.submit_feedback` and the Cloud model-download test).
-- **Next Up:**
-  - Implement `edge_app/api_client.py` (`submit_feedback`, `get_latest_model_info`, `download_latest_model`) with timeouts and graceful offline failure.
-  - Full end-to-end demo run: predict → submit feedback → retrain `v2.0.0` → pull update from the sidebar.
-  - Fill in final v2.0.0 accuracy, macro-F1, and Edge CPU latency in `docs/results.md`.
+### Day 4 — Edge Integration, Hot-Reload & Replay Training (`12/07/2026` — `Kent Lopez`)
+- **Completed by:** Kent Lopez
+  - Implemented `edge_app/api_client.py` (`submit_feedback`, `get_latest_model_info`, `download_latest_model`) with connection/read timeouts, atomic temp-file downloads, and graceful offline error handling.
+  - Wired `edge_app/app.py` to the Cloud API and added a sidebar model panel with **Check for model update** (downloads `model_v2.pt` to `artifacts/downloads/` and hot-swaps weights without restarting the UI) and **Reload local model**.
+  - Implemented incremental retraining (`training/train_update.py`) mixing `feedback_data/` corrections with a fixed `train`-split-only replay subset (20 images/class, seed `42`), cross-OS manifest path resolution, test-set leakage checks, and automatic `registry.json` promotion to `v2.0.0` (`91.67%` accuracy, `0.9153` macro-F1).
+
+### Day 5 — QA, End-to-End Verification & Final Results (`12/08/2026` — `Gabriel Infante`)
+- **Completed by:** Airam Tumbocon
+  - Patched `training/train_update.py` (`load_feedback()`) to ingest app-submitted corrections from `feedback_data/records.jsonl` alongside legacy class subfolders (`feedback_data/<class>/`).
+  - Enhanced `training/evaluate.py` with `--model` checkpoint selection and Edge CPU latency benchmarking (`avg` and `p95` ms).
+  - Executed the full automated test suite (`pytest -v`): **14/14 tests passing** across Cloud API endpoints, local Edge image/video inference, offline fallback resilience, and model artifact downloads.
+  - Completed the full end-to-end workflow (predict -> submit feedback -> retrain `v2.0.0` -> pull and hot-reload update in the Streamlit UI) and finalized `docs/results.md`.
+
+---
+
+## Setup and Installation
+1. Clone the Repository & Install Dependencies
+- Run these commands
+```bash
+git clone [https://github.com/dev-gabb-711/smart-waste-mlsys.git](https://github.com/dev-gabb-711/smart-waste-mlsys.git)
+cd smart-waste-mlsys
+python -m venv .venv
+```
+
+Activate the virutal environment
+- Windows (PowerShell): `.venv\Scripts\Activate.ps1`
+- Windows (Command Prompt): `.venv\Scripts\activate.bat`
+- macOS / Linux: `source .venv/bin/activate`
+
+Install the Python packages
+`pip install -r requirements.txt`
+
+2. Download the Trashnet Dataset (Outside the Repo)
+```bash
+cd ..
+curl.exe -L -o dataset-resized.zip [https://github.com/garythung/trashnet/raw/master/data/dataset-resized.zip](https://github.com/garythung/trashnet/raw/master/data/dataset-resized.zip)
+mkdir trashnet-raw
+tar -xf dataset-resized.zip -C trashnet-raw
+cd smart-waste-mlsys
+```
+
+Verify your folder structure looks like this:
+```text
+parent-folder/
+├── smart-waste-mlsys/        # Cloned Git repository
+└── trashnet-raw/
+    └── dataset-resized/
+        ├── cardboard/
+        ├── glass/
+        ├── paper/
+        └── plastic/
+```
+
+## How to Run Training and Evaluation
+Make sure your virtual environment (.venv) is active and you are inside the smart-waste-mlsys root directory:
+1. Train the baseline model (v1.0.0)
+- Trains the MobileNetV2 classifier head on the locked train split (1,384 images) and generates artifacts/model_v1.pt + artifacts/model_v1.json:
+```bash
+python training/train_baseline.py
+```
+
+2. Run Incremental Retraining (v2.0.0)
+- Mixes corrected samples from feedback_data/ (records.jsonl and/or class subfolders) with a fixed replay subset (20 images/class from the train split only), fine-tunes model_v1.pt, and writes artifacts/model_v2.pt, artifacts/model_v2.json, and updates artifacts/registry.json:
+```bash
+python training/train_update.py
+```
+
+3. Evaluate Model Accuracy & Edge CPU Latency
+Evaluates any .pt checkpoint against the locked 300-image test split and reports Accuracy, Macro Precision/Recall/F1, Confusion Matrix, and CPU inference latency (avg and p95 ms):
+```bash
+python training/evaluate.py --model artifacts/model_v1.pt
+python training/evaluate.py --model artifacts/model_v2.pt
+```
+
+4. Run the Automated Test Suite
+```bash
+pytest -v
+```
+
+## How to Run the Application (Edge + Cloud)
+You can run the system in Full Two-Tier Mode (Edge UI connected to the Cloud API for live feedback submission and over-the-air model updates) or Offline Edge-Only Mode.
+
+**Option A: Full Two-Tier Mode (Recommended)**
+- Open two terminals inside smart-waste-mlsys (with .venv activated in both):
+- Terminal 1 - Start Cloud FastAPI Server
+```bash
+uvicorn cloud_api.main:app --reload
+```
+  - Cloud API runs at http://127.0.0.1:8000 (interactive Swagger docs at http://127.0.0.1:8000/docs).
+- Terminal 2 - Start the Edge Streamlit App:
+```bash
+streamlit run edge_app/app.py
+```
+  - Opens the Edge UI in your browser at http://localhost:8501.
+
+**End-to-End Adaptive Loop Walkthrough:**
+1. In the Streamlit UI, select Live Webcam Stream, Take Photo, or Upload Image to classify a waste item locally on CPU.
+2. Under Submit correction / feedback, pick the true label (cardboard, paper, plastic, or glass) and click Submit feedback (sends the image + metadata to POST /feedback).
+3. Run python training/train_update.py --force to retrain and publish v2.0.0 to the Cloud model registry.
+4. In the Streamlit sidebar, click Check for model update to download model_v2.pt and hot-reload the model live without restarting the app.
+
+**Option B: Offline Edge-Only Mode**
+- If the Cloud API is not running, start only the Streamlit app:
+```bash
+streamlit run edge_app/app.py
+```
+- Local classification continues working offline with zero errors, and any submitted feedback is safely queued on disk under feedback_data/pending_stub/.
 
 ---
 
@@ -66,89 +154,7 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
 [Tier 2: Cloud (FastAPI + PyTorch)]
    │  4. Store feedback image & JSON metadata
    │  5. Fine-tune model on feedback + fixed replay subset
-   │  6. Evaluate candidate & publish versioned artifact (e.g., v1.1.0)
+   │  6. Evaluate candidate & publish versioned artifact (v2.0.0)
    ▼
 [Tier 1: Edge (Model Update)]
       7. Check metadata endpoint, download updated weights, and reload locally
-```
-
----
-
-## Teammate Setup & How to Run the Dataset Locally
-
-Because raw datasets and binary `.pt` model files are excluded via `.gitignore`, follow these steps on your machine to reproduce the exact same environment and baseline model:
-
-### 0. How to Run the App
-
-Type into console
-```bash
-streamlit run edge_app/app.py
-```
-Then access the Localhost or Network Link, wait for it a bit too load and then feel free to test it
-
-### 1. Clone the Repository & Create a Virtual Environment
-```bash
-git clone https://github.com/dev-gabb-711/smart-waste-mlsys.git
-cd smart-waste-mlsys
-python -m venv .venv
-```
-
-Activate the virtual environment:
-* **Windows (Command Prompt):** `.venv\Scripts\activate.bat`
-* **Windows (PowerShell):** `.venv\Scripts\Activate.ps1`
-* **macOS / Linux:** `source .venv/bin/activate`
-
-Install dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-### 2. Download the TrashNet Dataset (Outside the Repo)
-Navigate **one folder above** `smart-waste-mlsys` so the dataset stays outside Git:
-```bash
-cd ..
-curl.exe -L -o dataset-resized.zip https://github.com/garythung/trashnet/raw/master/data/dataset-resized.zip
-```
-*(On macOS/Linux, use `curl -L -o dataset-resized.zip ...` instead of `curl.exe`.)*
-
-Extract the archive into `trashnet-raw`:
-* **Windows (Command Prompt / PowerShell) & macOS/Linux:**
-  ```bash
-  mkdir trashnet-raw
-  tar -xf dataset-resized.zip -C trashnet-raw
-  ```
-
-Verify that your folder structure looks like this:
-```text
-parent-folder/
-├── smart-waste-mlsys/        # Your cloned Git repository
-└── trashnet-raw/
-    └── dataset-resized/
-        ├── cardboard/
-        ├── metal/
-        ├── paper/
-        └── plastic/
-```
-
-### 3. Generate Your Local Baseline Artifact (`v1.0.0`)
-Return to `smart-waste-mlsys` and run the baseline training script. Because `docs/split_manifest.json` is tracked in Git, the script will automatically use the **exact same locked train/val/test split**:
-```bash
-cd smart-waste-mlsys
-python training/train_baseline.py
-```
-This creates `artifacts/model_v1.pt` locally (~1–2 minutes on CPU).
-
-### 4. Test Local Offline Inference
-Run the Edge inference wrapper on any held-out test image:
-```bash
-python edge_app/inference.py ../trashnet-raw/dataset-resized/cardboard/cardboard400.jpg
-```
-
----
-
-## Team Role Ownership
-* **Member 1 (Edge UI & Integration Lead):** Streamlit UI (`edge_app/app.py`), webcam/upload input, correction form, Edge API client (`edge_app/api_client.py`).
-* **Member 2 (Edge Inference & Evaluation):** Inference wrapper (`edge_app/inference.py`), latency benchmarking, evaluation metrics (`training/evaluate.py`).
-* **Member 3 (Cloud API & Storage):** FastAPI endpoints (`cloud_api/main.py`), feedback storage (`cloud_api/storage.py`), model registry (`cloud_api/model_registry.py`).
-* **Member 4 (Training & Model Lifecycle):** Fine-tuning & replay update script (`training/train_update.py`), candidate evaluation, artifact versioning.
-* **Member 5 (Integration, Testing & Docs Coordinator):** End-to-end integration tests (`tests/`), architecture diagram, metrics documentation (`docs/results.md`), demo script.
