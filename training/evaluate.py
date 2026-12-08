@@ -1,7 +1,7 @@
 import argparse
 import json
 import time
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 
 import numpy as np
 import torch
@@ -25,10 +25,11 @@ DATASET_ROOT = ROOT.parent / "trashnet-raw" / "dataset-resized"
 
 
 def resolve_image_path(original_path):
-    original_path = Path(original_path)
-    if original_path.exists():
-        return original_path
-    parts = original_path.parts
+    # Manifest paths may be Windows-style (backslashes) or Mac/Linux-style (forward slashes).
+    # PureWindowsPath splits on both separators on any OS, so this works on every laptop.
+    if Path(original_path).exists():
+        return Path(original_path)
+    parts = PureWindowsPath(original_path).parts
     for i, part in enumerate(parts):
         if part.lower() == "dataset-resized":
             return DATASET_ROOT / Path(*parts[i + 1 :])
