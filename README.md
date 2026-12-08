@@ -33,14 +33,16 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
   - Created the model artifact registry (`cloud_api/model_registry.py`, `artifacts/registry.json`) with version history and `register_model()` support.
   - Verified all 5 Cloud API endpoints (`GET /health`, `POST /feedback`, `GET /feedback`, `GET /model/latest`, and `GET /model/download`).
 
-### Day 4 — Edge Integration, Hot-Reload & Replay Training (`12/07/2026` — `Kent Lopez`)
+### Day 4 — Edge Integration, Hot-Reload & Replay Training
 - **Completed by:** Kent Lopez
+- 
   - Implemented `edge_app/api_client.py` (`submit_feedback`, `get_latest_model_info`, `download_latest_model`) with connection/read timeouts, atomic temp-file downloads, and graceful offline error handling.
   - Wired `edge_app/app.py` to the Cloud API and added a sidebar model panel with **Check for model update** (downloads `model_v2.pt` to `artifacts/downloads/` and hot-swaps weights without restarting the UI) and **Reload local model**.
   - Implemented incremental retraining (`training/train_update.py`) mixing `feedback_data/` corrections with a fixed `train`-split-only replay subset (20 images/class, seed `42`), cross-OS manifest path resolution, test-set leakage checks, and automatic `registry.json` promotion to `v2.0.0` (`91.67%` accuracy, `0.9153` macro-F1).
 
-### Day 5 — QA, End-to-End Verification & Final Results (`12/08/2026` — `Gabriel Infante`)
+### Day 5 — QA, End-to-End Verification & Final Results
 - **Completed by:** Airam Tumbocon
+
   - Patched `training/train_update.py` (`load_feedback()`) to ingest app-submitted corrections from `feedback_data/records.jsonl` alongside legacy class subfolders (`feedback_data/<class>/`).
   - Enhanced `training/evaluate.py` with `--model` checkpoint selection and Edge CPU latency benchmarking (`avg` and `p95` ms).
   - Executed the full automated test suite (`pytest -v`): **14/14 tests passing** across Cloud API endpoints, local Edge image/video inference, offline fallback resilience, and model artifact downloads.
