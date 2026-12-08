@@ -101,9 +101,6 @@ class ResolvedPathDataset(Dataset):
 
 def resolve_image_path(record):
     """
-    split_manifest.json was written on another laptop, so its paths look like
-    C:\\Users\\Gabriel\\...\\dataset-resized\\glass\\glass12.jpg.
-
     Rebuild the path from the two parts that are machine independent, the
     class label and the file name, under this machine's DATASET_ROOT.
     PureWindowsPath understands both "\\" and "/" separators on any OS.
@@ -164,16 +161,26 @@ def load_manifest():
 # ============================================================
 
 def load_feedback():
-    if not FEEDBACK_ROOT.exists():
-        raise FileNotFoundError(f"Feedback folder not found: {FEEDBACK_ROOT}")
+    from cloud_api.storage import list_feedback_records, resolve_image_path as resolve_fb_path
 
     entries = []
     print("\nLoading feedback images...")
 
+    records = list_feedback_records()
+    jsonl_count = 0
+    for rec in records:
+        label = (rec.get("corrected_label") or "").strip().lower()
+        if label not in CLASSES:
+            continue
+        img_path = resolve_fb_path(rec)
+        if img_path.exists():
+            entries.append({"path": str(img_path), "label": label})
+            jsonl_count += 1
+    print(f"  records.jsonl: {jsonl_count} images")
+
     for cls in CLASSES:
         folder = FEEDBACK_ROOT / cls
         if not folder.exists():
-            print(f"  {cls}: no folder (skipped)")
             continue
         images = sorted(
             p for p in folder.iterdir()
@@ -182,12 +189,11 @@ def load_feedback():
             and not p.name.startswith(".")
         )
         entries.extend({"path": str(p), "label": cls} for p in images)
-        print(f"  {cls}: {len(images)} images")
+        print(f"  {cls}/: {len(images)} images")
 
     if not entries:
         raise ValueError(
-            f"No supported images found under {FEEDBACK_ROOT}. "
-            f"Expected feedback_data/<class>/<image>."
+            f"No supported images found in {FEEDBACK_ROOT}/records.jsonl or class subfolders."
         )
     return entries
 
