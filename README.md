@@ -26,7 +26,7 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
   - Verified end-to-end input-to-prediction flow across all three input modes locally.
 
 ### Day 3 — Cloud API & Feedback Pipeline (`cloud_api/`)
-- **Completed by:** Sofia Maravilla
+- **Completed by:** Kent Lopez
 
   - Implemented the FastAPI Cloud service (`cloud_api/main.py`) with interactive OpenAPI docs (`/docs`).
   - Built persistent feedback ingestion and validation (`cloud_api/storage.py`): uploads are validated as real JPEG/PNG images (max 10 MB), labels and confidence are checked, and records are written atomically with file locking to `feedback_data/images/` and `feedback_data/records.jsonl`.
@@ -34,7 +34,7 @@ An end-to-end, two-tier Machine Learning System (**Edge + Cloud**) built for our
   - Verified all 5 Cloud API endpoints (`GET /health`, `POST /feedback`, `GET /feedback`, `GET /model/latest`, and `GET /model/download`).
 
 ### Day 4 — Edge Integration, Hot-Reload & Replay Training
-- **Completed by:** Kent Lopez
+- **Completed by:** Sofia Maravilla
 - 
   - Implemented `edge_app/api_client.py` (`submit_feedback`, `get_latest_model_info`, `download_latest_model`) with connection/read timeouts, atomic temp-file downloads, and graceful offline error handling.
   - Wired `edge_app/app.py` to the Cloud API and added a sidebar model panel with **Check for model update** (downloads `model_v2.pt` to `artifacts/downloads/` and hot-swaps weights without restarting the UI) and **Reload local model**.
