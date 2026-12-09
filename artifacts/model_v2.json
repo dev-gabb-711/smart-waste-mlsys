@@ -12,12 +12,12 @@
     "total_training": 200,
     "test": 300
   },
-  "test_accuracy": 0.9167,
-  "test_macro_f1": 0.9153,
+  "test_accuracy": 0.8933,
+  "test_macro_f1": 0.8925,
   "artifact_file": "model_v2.pt",
   "base_version": "v1.0.0",
-  "baseline_test_accuracy": 0.9033,
-  "baseline_test_macro_f1": 0.9025,
+  "baseline_test_accuracy": 0.8867,
+  "baseline_test_macro_f1": 0.8864,
   "training": {
     "epochs": 10,
     "batch_size": 32,
@@ -26,5 +26,5 @@
     "random_seed": 42,
     "trainable": "classifier only (features frozen)"
   },
-  "created_at": "2026-12-06T23:13:28"
+  "created_at": "2026-12-09T14:12:06"
 }
